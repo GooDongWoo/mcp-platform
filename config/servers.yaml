@@ -1,0 +1,15 @@
+# MCP servers spawned by the orchestrator (stdio subprocess).
+# Use `python -m servers.<module>` after editable install.
+servers:
+  math:
+    command: python
+    args: ["-m", "servers.math_stdio"]
+    env: {}
+    cwd: null
+    enabled: true
+  echo:
+    command: python
+    args: ["-m", "servers.echo_stdio"]
+    env: {}
+    cwd: null
+    enabled: true

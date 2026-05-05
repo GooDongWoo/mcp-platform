@@ -1,0 +1,5 @@
+# Optional model aliases (orchestrator can resolve these to real Ollama names).
+aliases:
+  default: "llama3.2"
+  fast: "llama3.2"
+  coding: "codellama"
