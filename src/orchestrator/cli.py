@@ -7,6 +7,7 @@ from pathlib import Path
 
 import typer
 import uvicorn
+import logging
 
 from orchestrator.logging_config import configure_logging
 
